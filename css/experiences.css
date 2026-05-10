@@ -1,0 +1,24 @@
+/* ----- Work experience timeline ----- */
+.experiences svg {
+  width: var(--hex-width);
+  height: auto;
+  fill: var(--secondary);
+}
+
+.experiences .item {
+  margin-bottom: var(--gap);
+}
+
+.experiences .item .year {
+  /* width: 90px; */
+}
+
+.experiences .item .place {
+  font-size: var(--item-place-font-size);
+  margin-bottom: var(--item-place-margin-bottom);
+  margin-top: var(--item-place-margin-top);
+}
+
+.experiences .item h4 {
+  margin-bottom: calc(var(--gap) / 4);
+}

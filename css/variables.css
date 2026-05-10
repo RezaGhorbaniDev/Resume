@@ -1,13 +1,21 @@
 :root {
+  /* ----- Colors ----- */
   --bg-color: #f4fdff;
+  --color: #161616;
+  --primary: #e6af2e;
+  --secondary: #666467;
+  --muted-color: #455a64;
+
+  /* ----- Typography: body ----- */
   --font-family: "Estedad", sans-serif;
   --font-size: 14px;
   --font-weight: 500;
   --letter-spacing: 0;
   --line-height: 1.5;
-  --color: #161616;
 
+  /* ----- Typography: headings ----- */
   --header-font-family: "Estedad", serif;
+  --heading-font-weight: 600;
   --h1-font-size: 40pt;
   --h1-line-height: 1.2;
   --h3-font-size: 18pt;
@@ -17,26 +25,50 @@
   --h5-font-size: calc(var(--font-size) + 0.5pt);
   --h5-line-height: normal;
 
-  --primary: #e6af2e;
-  --secondary: #666467;
-
+  /* ----- Layout: page & columns ----- */
   --split-percent: 42.6%;
-
   --a4-y-padding: 3rem;
-
+  --a4-width: 21cm;
+  --a4-height: 29.7cm;
+  --a4-box-shadow: 0 0 10px #ccc;
   --gap: 1.75rem;
+  --column-text-indent: 0.625rem;
 
+  /* ----- Layout: rails & timeline bars ----- */
   --bar-width: 2px;
   --bar-radius: 2px;
 
+  /* ----- Icons / inline hex shapes ----- */
   --hex-width: 6px;
 
-  /* bio */
+  /* ----- Bio ----- */
   --bio-padding: calc(var(--split-percent) + var(--gap));
   --bio-hex-width: 35px;
   --bio-hex-height: calc(var(--bio-hex-width) * 1.125);
+  --bio-contact-line-height: calc(var(--line-height) * 1.2);
+  --bio-contact-label-font-weight: 700;
+  --bio-quote-inner-opacity: 0.6;
 
-  /* social */
+  /* ----- Section blocks (vertical rhythm) ----- */
+  --section-block-margin-top: calc(var(--gap) * 1.5);
+  --vertical-gap-loose: calc(var(--gap) / 1.5);
+  --h3-margin-bottom: var(--vertical-gap-loose);
+
+  /* ----- List items (credentials, experiences, etc.) ----- */
+  --item-title-font-size: calc(var(--font-size) + 1px);
+  --item-place-font-size: calc(var(--font-size) + 2px);
+  --item-place-margin-bottom: calc(var(--gap) / 4);
+  --item-place-margin-top: calc(var(--gap) / 6);
+
+  /* ----- Skills block ----- */
+  --skills-h4-margin-y: calc(var(--gap) / 2);
+  --skills-h5-margin-bottom: calc(var(--gap) / 3);
+
+  /* ----- Social ----- */
   --social-hex-width: calc(var(--gap) * 1.25);
   --social-hex-height: calc(var(--social-hex-width) * 1.125);
+
+  /* ----- Decorations / utilities ----- */
+  --divider-font-size: calc(var(--font-size) * 2.5);
+  --divider-offset-top: -2px;
 }

@@ -1,0 +1,19 @@
+/* ----- Skills blocks ----- */
+.skills {
+  margin-top: var(--section-block-margin-top);
+}
+
+.skills h4 {
+  margin-bottom: var(--skills-h4-margin-y);
+  margin-top: var(--skills-h4-margin-y);
+}
+
+.skills h5 {
+  margin-bottom: var(--skills-h5-margin-bottom);
+}
+
+.skills svg {
+  width: var(--hex-width);
+  height: auto;
+  fill: var(--secondary);
+}

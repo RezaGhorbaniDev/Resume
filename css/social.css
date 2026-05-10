@@ -1,0 +1,18 @@
+/* ----- Social links (hex buttons) ----- */
+.social a {
+  display: inline-block;
+  width: var(--social-hex-width);
+  height: var(--social-hex-height);
+
+  background-image: url("../img/hexagon-outlined.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  color: var(--secondary);
+  text-align: center;
+  padding-top: calc(var(--social-hex-height) / 4);
+}
+
+.social a svg {
+  width: calc(var(--social-hex-width) / 1.75);
+  height: auto;
+}

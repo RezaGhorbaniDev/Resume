@@ -1,0 +1,18 @@
+/* ----- Two-column sections + sidebar text indent ----- */
+.section-wrapper {
+  display: flex;
+  margin-top: var(--section-block-margin-top);
+}
+
+.section-wrapper > div:first-child {
+  flex: 0 0 var(--split-percent);
+}
+
+.section-wrapper > div:last-child {
+  flex: 1;
+}
+
+.contact,
+.about {
+  padding-left: var(--column-text-indent);
+}

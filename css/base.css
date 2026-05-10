@@ -1,0 +1,32 @@
+/* ----- Page shell: body, A4 frame, timeline bar ----- */
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  font-weight: var(--font-weight);
+  letter-spacing: var(--letter-spacing);
+  line-height: var(--line-height);
+  background-color: var(--bg-color);
+  color: var(--color);
+}
+
+.container {
+  padding: var(--a4-y-padding);
+}
+
+.a4 {
+  width: var(--a4-width);
+  height: var(--a4-height);
+  /* background-image: url("../img/bg-temp.png"); */
+  background-size: contain;
+  overflow: hidden;
+  box-shadow: var(--a4-box-shadow);
+}
+
+.bar {
+  width: var(--bar-width);
+  height: 100%;
+  background-color: var(--secondary);
+  border-radius: var(--bar-radius);
+  position: absolute;
+  top: 0;
+}

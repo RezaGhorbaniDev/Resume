@@ -1,0 +1,60 @@
+/* ----- Name / bio column (rail, job badge, quote) ----- */
+.bio {
+  position: relative;
+  padding-left: var(--bio-padding);
+}
+
+.bio .bar {
+  left: var(--split-percent);
+}
+
+.bio .contact {
+  line-height: var(--bio-contact-line-height);
+}
+
+.bio .contact span:first-child {
+  font-weight: var(--bio-contact-label-font-weight);
+}
+
+.bio .job {
+  height: calc(var(--bio-hex-height) + var(--gap) / 2);
+  position: relative;
+}
+
+.bio .job .quote {
+  height: 100%;
+  padding: calc(var(--gap) / 4) 0;
+  position: absolute;
+  top: 0;
+  left: calc(-1 * var(--gap) - var(--bio-hex-width) / 2);
+  background-color: var(--bg-color);
+}
+
+.bio .job .quote svg {
+  width: var(--bio-hex-width);
+  height: auto;
+  fill: var(--primary);
+}
+
+.bio .job .quote svg:last-child {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateY(-50%) translateX(-50%);
+  fill: var(--bg-color);
+  opacity: var(--bio-quote-inner-opacity);
+}
+
+.bio .job .title {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: calc(-2 * var(--split-percent));
+}
+
+.bio .job .title svg {
+  width: calc(var(--bio-hex-width) / 4);
+  height: auto;
+  fill: var(--primary);
+  margin-right: calc(var(--gap) / 2);
+}
