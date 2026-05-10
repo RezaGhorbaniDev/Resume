@@ -1,15 +1,15 @@
 :root {
   --bg-color: #f4fdff;
-  --font-family: "iranyekan", sans-serif; /* Default to Ubuntu */
+  --font-family: "Estedad", sans-serif;
   --font-size: 14px;
   --font-weight: 500;
   --letter-spacing: 0;
   --line-height: 1.5;
   --color: #161616;
 
-  --header-font-family: "iranyekan", serif;
+  --header-font-family: "Estedad", serif;
   --h1-font-size: 40pt;
-  --h1-line-height: normal;
+  --h1-line-height: 1.2;
   --h3-font-size: 18pt;
   --h3-line-height: normal;
   --h4-font-size: calc(var(--font-size) + 1pt);
