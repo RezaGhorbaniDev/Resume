@@ -1,1 +1,207 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap'); */
+
+/* Ubuntu Font Definitions */
+
+/* Bold */
+@font-face {
+    font-family: "Ubuntu";
+    font-style: normal;
+    font-weight: 700; /* Assuming 'B' stands for Bold */
+    font-display: swap;
+    src: url("../fonts/ubuntu/Ubuntu-B.woff") format("woff");
+}
+
+/* Bold Italic */
+@font-face {
+    font-family: "Ubuntu";
+    font-style: italic;
+    font-weight: 700; /* Assuming 'Bl' stands for Bold Italic */
+    font-display: swap;
+    src: url("../fonts/ubuntu/Ubuntu-Bl.woff") format("woff");
+}
+
+/* Condensed */
+@font-face {
+    font-family: "Ubuntu";
+    font-style: normal;
+    font-weight: normal; /* Assuming 'C' might not have a specific weight or is normal */
+    font-display: swap;
+    src: url("../fonts/ubuntu/Ubuntu-C.woff") format("woff");
+}
+
+/* Light */
+@font-face {
+    font-family: "Ubuntu";
+    font-style: normal;
+    font-weight: 300; /* Assuming 'L' stands for Light */
+    font-display: swap;
+    src: url("../fonts/ubuntu/Ubuntu-L.woff") format("woff");
+}
+
+/* Light Italic */
+@font-face {
+    font-family: "Ubuntu";
+    font-style: italic;
+    font-weight: 300; /* Assuming 'Ll' stands for Light Italic */
+    font-display: swap;
+    src: url("../fonts/ubuntu/Ubuntu-Ll.woff") format("woff");
+}
+
+/* Medium */
+@font-face {
+    font-family: "Ubuntu";
+    font-style: normal;
+    font-weight: 500; /* Assuming 'M' stands for Medium */
+    font-display: swap;
+    src: url("../fonts/ubuntu/Ubuntu-M.woff") format("woff");
+}
+
+/* Medium Italic */
+@font-face {
+    font-family: "Ubuntu";
+    font-style: italic;
+    font-weight: 500; /* Assuming 'Ml' stands for Medium Italic */
+    font-display: swap;
+    src: url("../fonts/ubuntu/Ubuntu-Ml.woff") format("woff");
+}
+
+/* Regular */
+@font-face {
+    font-family: "Ubuntu";
+    font-style: normal;
+    font-weight: 400; /* Assuming 'R' stands for Regular */
+    font-display: swap;
+    src: url("../fonts/ubuntu/Ubuntu-R.woff") format("woff");
+}
+
+/* Regular Italic */
+@font-face {
+    font-family: "Ubuntu";
+    font-style: italic;
+    font-weight: 400; /* Assuming 'Rl' stands for Regular Italic */
+    font-display: swap;
+    src: url("../fonts/ubuntu/Ubuntu-Rl.woff") format("woff");
+}
+
+/* Roboto Light Font Definitions */
+/* Note: These are separate from Ubuntu, so they need their own font-family name or be combined if they are intended to be variants of the same font family */
+
+@font-face {
+    font-family: "Roboto Light"; /* Using a distinct name for clarity */
+    font-style: normal;
+    font-weight: 400; /* Assuming 'Light' corresponds to a normal weight for this font */
+    font-display: swap;
+    src: url("../fonts/roboto/Roboto_Light.ttf") format("truetype"),
+         url("../fonts/roboto/Roboto_Light.woff") format("woff"),
+         url("../fonts/roboto/Roboto_Light.woff2") format("woff2");
+}
+
+/* Roboto Regular Font Definitions */
+@font-face {
+    font-family: "Roboto Regular"; /* Using a distinct name for clarity */
+    font-style: normal;
+    font-weight: 400; /* Assuming 'Regular' corresponds to a normal weight */
+    font-display: swap;
+    src: url("../fonts/roboto/Roboto_Regular.ttf") format("truetype"),
+         url("../fonts/roboto/Roboto_Regular.woff") format("woff"),
+         url("../fonts/roboto/Roboto_Regular.woff2") format("woff2");
+}
+
+/* ============================================================================
+   IRAN YEKAN FONT FAMILY
+   ============================================================================
+   Name: IRANYekan Font
+   Version: 3.3
+   Author: Moslem Ebrahimi (moslemebrahimi.com)
+   Website: http://fontiran.com
+   Copyright: Commercial/Proprietary Software
+   This set of fonts are used in this project under the license
+   ============================================================================ */
+
+@font-face {
+    font-family: iranyekan;
+    font-style: normal;
+    font-weight: 100;
+    font-display: swap;
+    src: url("../fonts/iranyekan/woff2/iranyekanwebthinfanum.woff2") format("woff2"),
+         url("../fonts/iranyekan/woff/iranyekanwebthinfanum.woff") format("woff"),
+         url("../fonts/iranyekan/ttf/iranyekanwebthinfanum.ttf") format("truetype"),
+         url("../fonts/iranyekan/eot/iranyekanwebthinfanum.eot?#iefix") format("embedded-opentype");
+}
+
+@font-face {
+    font-family: iranyekan;
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url("../fonts/iranyekan/woff2/iranyekanweblightfanum.woff2") format("woff2"),
+         url("../fonts/iranyekan/woff/iranyekanweblightfanum.woff") format("woff"),
+         url("../fonts/iranyekan/ttf/iranyekanweblightfanum.ttf") format("truetype"),
+         url("../fonts/iranyekan/eot/iranyekanweblightfanum.eot?#iefix") format("embedded-opentype");
+}
+
+@font-face {
+    font-family: iranyekan;
+    font-style: normal;
+    font-weight: normal;
+    font-display: swap;
+    src: url("../fonts/iranyekan/woff2/iranyekanwebregularfanum.woff2") format("woff2"),
+         url("../fonts/iranyekan/woff/iranyekanwebregularfanum.woff") format("woff"),
+         url("../fonts/iranyekan/ttf/iranyekanwebregularfanum.ttf") format("truetype"),
+         url("../fonts/iranyekan/eot/iranyekanwebregularfanum.eot?#iefix") format("embedded-opentype");
+}
+
+@font-face {
+    font-family: iranyekan;
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("../fonts/iranyekan/woff2/iranyekanwebmediumfanum.woff2") format("woff2"),
+         url("../fonts/iranyekan/woff/iranyekanwebmediumfanum.woff") format("woff"),
+         url("../fonts/iranyekan/ttf/iranyekanwebmediumfanum.ttf") format("truetype"),
+         url("../fonts/iranyekan/eot/iranyekanwebmediumfanum.eot?#iefix") format("embedded-opentype");
+}
+
+@font-face {
+    font-family: iranyekan;
+    font-style: normal;
+    font-weight: bold;
+    font-display: swap;
+    src: url("../fonts/iranyekan/woff2/iranyekanwebboldfanum.woff2") format("woff2"),
+         url("../fonts/iranyekan/woff/iranyekanwebboldfanum.woff") format("woff"),
+         url("../fonts/iranyekan/ttf/iranyekanwebboldfanum.ttf") format("truetype"),
+         url("../fonts/iranyekan/eot/iranyekanwebboldfanum.eot?#iefix") format("embedded-opentype");
+}
+
+@font-face {
+    font-family: iranyekan;
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url("../fonts/iranyekan/woff2/iranyekanwebextraboldfanum.woff2") format("woff2"),
+         url("../fonts/iranyekan/woff/iranyekanwebextraboldfanum.woff") format("woff"),
+         url("../fonts/iranyekan/ttf/iranyekanwebextraboldfanum.ttf") format("truetype"),
+         url("../fonts/iranyekan/eot/iranyekanwebextraboldfanum.eot?#iefix") format("embedded-opentype");
+}
+
+@font-face {
+    font-family: iranyekan;
+    font-style: normal;
+    font-weight: 850;
+    font-display: swap;
+    src: url("../fonts/iranyekan/woff2/iranyekanwebblackfanum.woff2") format("woff2"),
+         url("../fonts/iranyekan/woff/iranyekanwebblackfanum.woff") format("woff"),
+         url("../fonts/iranyekan/ttf/iranyekanwebblackfanum.ttf") format("truetype"),
+         url("../fonts/iranyekan/eot/iranyekanwebblackfanum.eot?#iefix") format("embedded-opentype");
+}
+
+@font-face {
+    font-family: iranyekan;
+    font-style: normal;
+    font-weight: 900;
+    font-display: swap;
+    src: url("../fonts/iranyekan/woff2/iranyekanwebextrablackfanum.woff2") format("woff2"),
+         url("../fonts/iranyekan/woff/iranyekanwebextrablackfanum.woff") format("woff"),
+         url("../fonts/iranyekan/ttf/iranyekanwebextrablackfanum.ttf") format("truetype"),
+         url("../fonts/iranyekan/eot/iranyekanwebextrablackfanum.eot?#iefix") format("embedded-opentype");
+}
